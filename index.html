@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0%;
+      padding: 0%;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: beige;
+      display: flex;
+      justify-content: center;
+      text-align: justify;
+      align-items: center;
+      position: relative;
+      flex-direction: column;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    .designn {
+      width: max(512px, 100px);
+      max-height: 100px;
+      aspect-ratio: 1212 / 684;
+      color: blue;
+      display: flex;
+      padding-top: 20px;
+      padding-bottom: 20px;
+    }
+
+    .recc {
+      width: 512px;
+      height: 10px;
+      background-color: chartreuse;
+      display: flex;
+      flex-direction: row;
+      padding-left: 30px;
+    }
+
+    .recc2 {
+      width: 100px;
+      height: 10px;
+      background-color: crimson;
+      display: flex;
+      flex-direction: row;
+    }
+
+    .textbox {
+      text-align: center;
+      width: 512px;
+      font-size: xx-large;
+      padding-bottom: 20px;
+    }
+
+    .design {
+      width: max(512px, 5.8vw);
+      aspect-ratio: 1212 / 684;
+
+      display: grid;
+
+    }
+
+    .design2 {
+      width: 512px;
+      height: 424px;
+
+      display: grid;
+
+    }
+
+    .rec1 {
+      width: 100px;
+      height: 10px;
+      background-color: brown;
+      display: flex;
+
+    }
+
+    .rec2 {
+      width: 100px;
+      height: 10px;
+      background-color: blue;
+      display: flex;
+      flex-direction: row;
+    }
+
+    .container {
+      position: relative;
+      width: 325px;
+      height: 140px;
+    }
+
+    @keyframes myanimation {
+      from {
+        transform: rotate(-15deg);
+        width: 100px;
+      }
+
+      to {
+        transform: rotate(180deg);
+        width: 600px;
+      }
+    }
+
+    @keyframes myanimation2 {
+      from {
+        transform: rotate(180deg);
+        width: 100px;
+      }
+
+      to {
+        transform: rotate(-15deg);
+        width: 600px;
+      }
+
+    }
+
+    @keyframes size_typo {
+      from {
+        font-size: 1em;
+      }
+
+      to {
+        font-size: 3em;
+      }
+    }
+
+    @keyframes move_pos {
+      0% {
+        top: 0;
+        left: 0;
+      }
+
+      25% {
+        top: 0;
+        left: 90%;
+      }
+
+      50% {
+        top: 90%;
+        left: 90%;
+      }
+
+      75% {
+        top: 90%;
+        left: 0;
+      }
+    }
+
+    .cir {
+      display: flex;
+      width: 100px;
+      height: 100px;
+      border: 8px dashed red;
+      animation-name: myanimation;
+      border-radius: 50%;
+      animation: myanimation 10s infinite;
+      top: 18px;
+      left: 108px;
+      transform: rotate(-15deg);
+    }
+
+    .cir2 {
+      display: flex;
+      flex-direction: row;
+      width: 100px;
+      height: 100px;
+      border: 8px dashed navy;
+      animation-name: myanimation2;
+      animation: myanimation2 10s infinite;
+      border-radius: 50%;
+      top: 18px;
+      left: 208px;
+      transform: rotate(-15deg);
+    }
+
+    .cir3 {
+      display: flex;
+      flex-direction: row;
+      width: 50px;
+      height: 50px;
+      border: 8px dashed mediumslateblue;
+      border-radius: 50%;
+      top: 18px;
+      left: 208px;
+      transform: rotate(-15deg);
+    }
+
+    .container2 {
+      display: flex;
+      flex-direction: row;
+      width: 325px;
+      height: 140px;
+    }
+
+    .cir11 {
+      display: flex;
+      width: 100px;
+      height: 100px;
+      border: 8px dashed wheat;
+      border-radius: 50%;
+      top: 18px;
+      left: 108px;
+      transform: rotate(-15deg);
+    }
+
+    .cir22 {
+      display: flex;
+      flex-direction: row;
+      width: 100px;
+      height: 100px;
+      border: 8px dashed yellowgreen;
+      border-radius: 50%;
+      top: 18px;
+      left: 208px;
+      transform: rotate(-15deg);
+    }
+
+    .cir33 {
+      display: flex;
+      flex-direction: row;
+      width: 50px;
+      height: 50px;
+      border: 8px dashed peru;
+      border-radius: 50%;
+      top: 18px;
+      left: 208px;
+      transform: rotate(-15deg);
+    }
+
+    .pbar {
+      display: flex;
+      width: 210px;
+      height: 25px;
+      background: violet;
+      top: 51px;
+      left: 48px;
+      transform: rotate(20deg);
+      z-index: 2;
+    }
+
+    .pbar2 {
+      display: flex;
+      width: 210px;
+      height: 25px;
+      background: palegreen;
+      top: 51px;
+      left: 48px;
+      transform: rotate(90deg);
+      z-index: 2;
+    }
+
+    .pbar3 {
+      display: flex;
+      flex-direction: row;
+      width: 210px;
+      height: 25px;
+      background: rebeccapurple;
+      top: 101px;
+      left: 158px;
+      transform: rotate(90deg);
+      z-index: 2;
+    }
+
+    .bbar {
+      display: flex;
+      width: 9px;
+      height: 16px;
+      background: lavender;
+      top: 79px;
+      left: 293px;
+    }
+
+    .lorem {
+      text-align: justify;
+      width: 512px;
+      padding-top: 20px;
+    }
+
+    .lorem p:hover {
+      animation-name: size_typo;
+      animation-duration: 3s;
+    }
+
+    .rect_move {
+      z-index: 5;
+      animation-name: move_pos;
+      animation-duration: 2s;
+      animation-iteration-count: infinite;
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100px;
+      height: 100px;
+      background-color: aqua;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="designn">
+    <div class="recc">
+
+    </div>
+    <div class="recc2">
+
+
+    </div>
+  </div>
+  <div class="textbox">
+    <h1>
+      Interpretation
+    </h1>
+  </div>
+  <div class="container">
+    <div class="rect_move"></div>
+    <div class="cir"></div>
+    <div class="cir2"></div>
+    <div class="pbar"></div>
+    <div class="pbar2"></div>
+    <div class="pbar3"></div>
+    <div class="bbar"></div>
+    <div class="cir3"></div>
+  </div>
+  <div class="container2">
+    <div class="cir11"></div>
+    <div class="cir22"></div>
+    <div class="cir33"></div>
+
+    <div class="design">
+      <div class="rec1">
+
+      </div>
+      <div class="rec2">
+
+      </div>
+    </div>
+
+    <div class="lorem">
+      <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Non, rem! Iste reprehenderit sequi dolorem
+        accusantium. Quia porro, eius nisi, exercitationem qui incidunt velit eveniet fuga dignissimos, rerum placeat
+        atque voluptatem.</p>
+    </div>
+
+</body>
+
+</html>
